@@ -1,6 +1,6 @@
 ###Welcome to the Capstone_SeaFlow wiki!
 
-Data Science Application in Marine Biology to examine the [SeaFlow Data](http://armbrustlab.ocean.washington.edu/resources/seaflow)
+Data Science Application in Marine Biology to examine the [SeaFlow Data](http://armbrustlab.ocean.washington.edu/resources/seaflow).
 
 ####Introduction
 
