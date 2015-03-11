@@ -1,4 +1,4 @@
-##### For the UW-eScience and Oceanography (Sponsor), and iSchool
+##### For the UW-eScience and Oceanography (Sponsor), and UW iSchool
 
 1. A Python script that	can	run	PCA	on	an	individual	SeaFlow	3-minute	file
 2. An	initial	solution	that	clusters	the	results	of	multiple	SeaFlow	files,	
