@@ -4,13 +4,15 @@ Data Science Application in Marine Biology to examine the SeaFlow Data
 
 ####Introduction
 
-This project is being going on at UW Seattle. The current work on this project is being done as a Capstone project primarily by Abhigyan Kaustubh, Elton Dias, and Tanmay Modak - who will be the prime contributors of this repo for the period of this capstone project. The aforementioned current work involves analyzing the SeaFlow Data to explore and have a greater comprehension of Marine Biology using various Machine Learning Algorithms.
+This project is  going on at UW Seattle. The current work on this project is being performed as a Capstone project primarily by [Abhigyan Kaustubh](www.linkedin.com/in/abhigyankaustubh/en), [Elton Dias](www.linkedin.com/in/eltondias/en), and [Tanmay Modak](www.linkedin.com/pub/tanmay-modak/58/537/a2b/en) - who will be the prime contributors of this repo for the duration of the project. 
+
+The work involves analysing the SeaFlow Data to gain a greater comprehension of Marine Biology using various Machine Learning algorithms, primarily under the guidance of [Bill Howe](www.linkedin.com/in/billghowe/en) and [Sophie Clayton]((www.linkedin.com/in/sophieaclayton/en).
 
 ####Project Background
 
-Oceanographers use flow cytometry to measure the optical properties of a given sample of water through radial dispersion. This is done by attaching flow cytometers to the bottom of ships that conduct research, thus enabling coverage of a vast body of water.
+Oceanographers use Flow Cytometry to measure the optical properties of a given sample of water through radial dispersion. This is done by attaching Flow Cytometers to the bottom of ships that conduct research, thus enabling coverage of a vast body of water.
 
-We plan to collect flow cytometry data obtained at 3 minute time intervals (might change), and use a suitable clustering technique to identify regions in the water body that have similar trends in microscopic life form population.
+We plan to collect Flow Cytometry data obtained at 3 minute time intervals (might change), and use a suitable clustering technique to identify regions in the water body that have similar trends in microscopic life form population.
 
 ####Project Objectives
 
