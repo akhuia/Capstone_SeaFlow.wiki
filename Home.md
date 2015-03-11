@@ -13,7 +13,7 @@ We plan to collect flow cytometry data obtained at 3 minute time intervals (migh
 3. To draw meaningful inferences about the variation of the population of these life forms (and possibly correlate these inferences with environmental factors like temperature, salinity, etc.).
 4. To successfully implement our algorithm in relevant environments (initially in Python, and potentially Myria and/or other large-scale systems)
 
-For our Capstone project, we intend to learn the following through implementation of the SeaFlow project:
+#####For our Capstone project, we intend to learn the following through implementation of the SeaFlow project:
 
 1. Cleaning/ formatting, and processing big data sets, preferably of the order of terabytes. 
 2. Using different algorithms like PCA or others (depends on the type of data) to normalize stuff.
