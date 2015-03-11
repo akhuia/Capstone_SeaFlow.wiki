@@ -26,16 +26,15 @@ deployment	over	large	Big	Data	Systems	for	parallel	processing.
 3. Knowledgeable resources	(Domain	Experts)	to	acknowledge	the	
 correct	application	of	computing	constructs	to	classify	the	data.
 
-####Success	factors
-1. Sign-off	from	the	science	stakeholders	on	our	model	of	the	problem	
-and	intended	solution
-2. The	insights	that	can	be	obtained	by	observing	the	data	and	
-implementing	these	clustering	algorithms.	
-3. A	preliminary	clustering	solution	that	can	identify	specific	regions	of	
-water	in	a	small,	contrived	sample	of	the	data.
-4. A	full-scale	clustering	solution	using	Myria	or	other	platform	that	
-identifies	patterns	across	multiple	cruises.
-5. Scientific	insight	derived	from	this	exercise,	as	defined	by	the	science	
-stakeholder.
-6. Delivery	of	all	code,	examples,	and	documentation	required	for	
-researchers	to	extend	our methods,	observations	and	inferences.
+####In scope
+
+Identifying	a	clustering	technique	for	the	given	data	problem	and	using	
+the	insights	to	determine	the	marine	ecosystem	for	a	given	area	of	
+sampling.	Inferences	on	the	ecosystem	will	be	determined	by	the	
+organisms	only	with	no	utilization	of	external	factors	like	salinity,	
+temperature,	currents…etc.
+
+####Out of scope
+Utilizing	additional	dataset	features	like	salinity,	temperature,etc	to	
+draw	conclusions	over	the	marine	ecosystem	as	well	as	understanding	
+migration	patterns	of	the	marine	organism.	
