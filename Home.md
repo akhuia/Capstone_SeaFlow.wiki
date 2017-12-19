@@ -1,8 +1,8 @@
-###Welcome to the Capstone_SeaFlow wiki!
+# Welcome to the SeaFlow wiki!
 
 Data Science Application in Marine Biology to examine the [SeaFlow Data](http://armbrustlab.ocean.washington.edu/resources/seaflow).
 
-####Introduction
+## Introduction
 
 This project is  going on at UW Seattle. The current work on this project is being performed as a Capstone project primarily by [Abhigyan Kaustubh](www.linkedin.com/in/abhigyankaustubh/en), [Elton Dias](www.linkedin.com/in/eltondias/en), and [Tanmay Modak](www.linkedin.com/pub/tanmay-modak/58/537/a2b/en) - who will be the prime contributors of this repo for the duration of the project. 
 
